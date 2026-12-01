@@ -1,0 +1,595 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kuis Bahasa Inggris Kelas 9</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: one narrow "notebook sheet" column. Red margin rule on each sheet, faint blue ruled lines behind, like the student's SiDU notebook. */
+:root{
+  --bg:#f3f7fb; --sheet:#ffffff; --ink:#142238; --muted:#566377;
+  --rule:#dbe7f4; --line:#c6d6e8; --margin:#e4575f;
+  --blue:#2159c9; --on-blue:#ffffff; --blue-soft:#e4edfc;
+  --green:#16813f; --on-green:#ffffff; --green-soft:#def3e6;
+  --red:#c53030; --red-soft:#fbe6e6;
+  --amber:#a86400; --amber-soft:#fdf0d4;
+  --font-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --font-body:'Nunito Sans','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1623; --sheet:#152033; --ink:#e8eef8; --muted:#9db0c8;
+    --rule:#1b2a42; --line:#2c4263; --margin:#e0626a;
+    --blue:#7ea6ff; --on-blue:#0c1a3a; --blue-soft:#1e3258;
+    --green:#3dc577; --on-green:#052412; --green-soft:#133a26;
+    --red:#ff8585; --red-soft:#3d1f24;
+    --amber:#f2b640; --amber-soft:#3e2f10;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1623; --sheet:#152033; --ink:#e8eef8; --muted:#9db0c8;
+  --rule:#1b2a42; --line:#2c4263; --margin:#e0626a;
+  --blue:#7ea6ff; --on-blue:#0c1a3a; --blue-soft:#1e3258;
+  --green:#3dc577; --on-green:#052412; --green-soft:#133a26;
+  --red:#ff8585; --red-soft:#3d1f24;
+  --amber:#f2b640; --amber-soft:#3e2f10;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{
+  background-color:var(--bg);
+  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule) 31px,var(--rule) 32px);
+  color:var(--ink); font-family:var(--font-body); font-size:16px; line-height:1.55;
+  padding-block:20px 56px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:20px 18px 22px 30px;position:relative;min-width:0}
+.sheet::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;background:var(--margin);opacity:.7}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:700}
+h2{font-size:1.15rem;font-weight:600}
+h3{font-size:1rem;font-weight:600}
+p{margin:0}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.sub{color:var(--muted);margin-top:6px}
+.mat{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.mat li{display:flex;flex-direction:column;gap:2px;padding-left:12px;border-left:3px solid var(--line)}
+.mat b{font-weight:700}
+.mat span{color:var(--muted);font-size:.92rem}
+.facts{list-style:none;margin:20px 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{flex:1 1 130px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.9rem;color:var(--muted)}
+.facts b{display:block;font-family:var(--font-display);font-size:1.3rem;color:var(--ink)}
+.btn{font:inherit;font-weight:700;border:0;border-radius:10px;padding:13px 20px;cursor:pointer;min-height:48px;color:var(--ink);background:var(--blue-soft)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn-start{width:100%;background:var(--green);color:var(--on-green);font-size:1.15rem;letter-spacing:.02em}
+.btn-primary{background:var(--blue);color:var(--on-blue)}
+.btn-ghost{background:transparent;border:1.5px solid var(--line)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pos{font-family:var(--font-display);font-weight:700;font-size:1.05rem}
+.prog{font-size:.85rem;color:var(--muted)}
+.bar{height:6px;border-radius:99px;background:var(--rule);overflow:hidden;margin-top:10px}
+.bar>i{display:block;height:100%;background:var(--blue);transition:width .2s}
+.listbtn{font:inherit;font-weight:700;background:var(--sheet);border:1.5px solid var(--line);border-radius:8px;padding:8px 14px;color:var(--ink);cursor:pointer;min-height:44px}
+.listbtn[aria-expanded="true"]{background:var(--blue-soft);border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:8px;margin-top:14px}
+.cell{font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;border:1.5px solid var(--line);border-radius:8px;background:var(--sheet);color:var(--ink);cursor:pointer;padding:4px;line-height:1.2}
+.cell .n{font-weight:700;font-variant-numeric:tabular-nums}
+.cell .l{font-size:.78rem;font-weight:700;min-height:1em;color:var(--blue)}
+.cell.ans{background:var(--blue-soft);border-color:var(--blue)}
+.cell.dbt{background:var(--amber-soft);border-color:var(--amber)}
+.cell.dbt .l{color:var(--amber)}
+.cell.cur{outline:2.5px solid var(--ink);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:.82rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--line);vertical-align:-1px;margin-right:5px}
+.legend .a{background:var(--blue-soft);border-color:var(--blue)}
+.legend .d{background:var(--amber-soft);border-color:var(--amber)}
+.panelfoot{margin-top:14px;display:flex;justify-content:flex-end}
+
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.qtext{font-size:1.1rem;font-weight:600;line-height:1.45}
+.qno{font-family:var(--font-display);color:var(--muted);margin-right:4px}
+.ctx{border-collapse:collapse;margin:12px 0 0;font-size:.92rem;width:100%}
+.ctxw{overflow-x:auto;margin-top:12px}
+.ctxw .ctx{margin:0;min-width:260px}
+.ctx th,.ctx td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.ctx th{background:var(--blue-soft);font-weight:700}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--sheet);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font:inherit;cursor:pointer;min-height:52px}
+.ltr{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.otext{min-width:0;overflow-wrap:anywhere;padding-top:3px}
+.opt[aria-checked="true"]{border-color:var(--blue);background:var(--blue-soft)}
+.opt[aria-checked="true"] .ltr{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.chip{font:inherit;font-weight:700;font-size:.92rem;background:var(--sheet);border:1.5px solid var(--line);border-radius:99px;padding:8px 16px;color:var(--ink);cursor:pointer;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+.link{font:inherit;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:8px;min-height:44px}
+.link[disabled]{opacity:.4;cursor:not-allowed}
+.nav{display:flex;gap:10px}
+.nav .btn{flex:1}
+.hint{font-size:.85rem;color:var(--muted);text-align:center}
+
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stat{flex:1 1 90px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.stat b{display:block;font-family:var(--font-display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat span{font-size:.82rem;color:var(--muted)}
+.stat.ok b{color:var(--green)} .stat.bad b{color:var(--red)} .stat.blank b{color:var(--amber)}
+.score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:6px}
+.score b{font-family:var(--font-display);font-size:3.2rem;line-height:1;font-variant-numeric:tabular-nums}
+.score span{color:var(--muted)}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.nums button{font:inherit;font-weight:700;min-width:44px;min-height:40px;border-radius:8px;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer}
+.tb{display:flex;flex-direction:column;gap:14px;margin-top:14px}
+.tr .row{display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.tr .row span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr .meter{height:8px;border-radius:99px;background:var(--rule);overflow:hidden;margin-top:6px}
+.tr .meter i{display:block;height:100%}
+.tr .msg{font-size:.88rem;color:var(--muted);margin-top:4px}
+.good i{background:var(--green)} .mid i{background:var(--amber)} .low i{background:var(--red)}
+details.note{border-top:1px solid var(--line);padding:10px 0}
+details.note summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center}
+details.note ul{margin:6px 0 4px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.rv{display:flex;flex-direction:column;gap:12px}
+.rv .head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.st{font-size:.8rem;font-weight:700;border-radius:99px;padding:3px 12px}
+.st.ok{background:var(--green-soft);color:var(--green)}
+.st.bad{background:var(--red-soft);color:var(--red)}
+.st.blank{background:var(--amber-soft);color:var(--amber)}
+.ro{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:8px;padding:9px 12px}
+.ro .ltr{width:26px;height:26px;font-size:.8rem}
+.ro .m{margin-left:auto;font-size:.78rem;font-weight:700;white-space:nowrap;padding-left:8px}
+.ro.right{border-color:var(--green);background:var(--green-soft)}
+.ro.right .m{color:var(--green)}
+.ro.wrong{border-color:var(--red);background:var(--red-soft)}
+.ro.wrong .m{color:var(--red)}
+.exp{background:var(--blue-soft);border-radius:8px;padding:10px 14px;font-size:.95rem}
+.exp b{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+.sumline{font-size:.88rem;color:var(--muted)}
+.opt.right{border-color:var(--green);background:var(--green-soft)}
+.opt.right .ltr{background:var(--green);border-color:var(--green);color:var(--on-green)}
+.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.opt.wrong .ltr{background:var(--red);border-color:var(--red);color:var(--sheet)}
+.opt[disabled]{cursor:default;color:var(--ink)}
+.opt .m{margin-left:auto;font-size:.78rem;font-weight:700;white-space:nowrap;padding:3px 0 0 8px}
+.opt.right .m{color:var(--green)} .opt.wrong .m{color:var(--red)}
+.btn-check{width:100%;margin-top:14px;background:var(--blue);color:var(--on-blue)}
+.fb{margin-top:16px;border-radius:8px;padding:12px 14px;border:1.5px solid var(--line)}
+.fb:focus{outline:none}
+.fb.ok{background:var(--green-soft);border-color:var(--green)}
+.fb.bad{background:var(--red-soft);border-color:var(--red)}
+.fb .fbt{font-family:var(--font-display);font-weight:700;font-size:1.2rem}
+.fb.ok .fbt{color:var(--green)} .fb.bad .fbt{color:var(--red)}
+.sheet>.exp{margin-top:12px}
+.cell.okc{background:var(--green-soft);border-color:var(--green)}
+.cell.okc .l{color:var(--green)}
+.cell.badc{background:var(--red-soft);border-color:var(--red)}
+.cell.badc .l{color:var(--red)}
+.legend .g{background:var(--green-soft);border-color:var(--green)}
+.legend .r{background:var(--red-soft);border-color:var(--red)}
+@media (prefers-reduced-motion:reduce){.bar>i{transition:none}}
+</style>
+
+<div id="app"></div>
+
+<script>
+(function(){
+var LTR=['A','B','C','D'];
+
+var TOPICS={
+  report:{name:'Report Text',desc:'tujuan, generic structure, language features, jenis topik',notes:[
+    'Tujuan: menggambarkan sesuatu secara umum (describe something in general).',
+    'Generic structure: General classification (memperkenalkan dan mendefinisikan topik), lalu Description (bagian dan fungsinya, sifat/kualitas, kebiasaan atau perilaku).',
+    'Language features: simple present tense; general nouns (cat, TV, elephants); linking/relational verbs (is, are, has, have); technical terms.',
+    'Topik: animals (lion, chicken, horse, fish, tiger), plants (flower, apple, grape, garlic, spinach), things (table, chair, backpack, radio, spoon), public places/buildings (bus station, hospital, supermarket, park, restaurant), natural phenomena (rain, storm, flood, earthquake, eclipse).'
+  ]},
+  deg:{name:'Degrees of Comparison',desc:'positive, comparative, superlative, bentuk beraturan dan tidak beraturan',notes:[
+    'Positive: as + adjective + as (Keysa is as old as Umi).',
+    'Comparative: adjective-er + than atau more + adjective + than (Umi is older than Cindy).',
+    'Superlative: the + adjective-est atau the most + adjective (Jauvani is the oldest of all).',
+    'Berakhiran -e cukup tambah -r/-st: brave → braver → bravest; wise → wiser → wisest; pale, ripe.',
+    'Satu suku kata dengan pola konsonan–vokal–konsonan: gandakan konsonan akhir: red → redder → reddest; dim, mad, flat, glad.',
+    'Berakhiran -y: y menjadi i: tasty → tastier → tastiest; angry, sleepy, lively, grumpy.',
+    'Adjective panjang memakai more/most: humble, noble, common, sincere, sudden, mature, modest, proper, solid, gracious, confident, delicate, unfortunate, adorable, unbelievable, considerate, irresponsible, mysterious, unpredictable.',
+    'Tidak beraturan: good/well → better → best; bad/ill → worse → worst; many/much → more → most; few → fewer → fewest; little → less → least; far → farther/further → farthest/furthest.',
+    'Contoh kalimat: A giraffe is taller than an elephant; An elephant is the heaviest of all; HP A is more expensive than HP B; HP C is the worst of all.'
+  ]},
+  voc:{name:'Vocabulary & Bacaan Orangutan',desc:'padanan kata (Activity 19) dan benar/salah tentang orangutan',notes:[
+    'Verb: roam = berkeliaran; grasp = menggenggam; wean = menyapih; endanger = membahayakan.',
+    'Noun: infant = bayi; termite = rayap; air sacs = kantong udara; gestational period = masa kehamilan.',
+    'Adjective/adverb: solitary = sendiri/menyendiri; occasionally = kadang-kadang; scarce = jarang/langka.',
+    'Isi bacaan (latihan true/false): betina lebih kecil daripada jantan; orangutan tidak hidup berkelompok; betina tidak melahirkan 3–4 bayi sekaligus; peraturan perburuan belum menghentikan pembunuhan orangutan; kebakaran hutan di Sumatra dan Borneo tahun 1997 dan 1998 menewaskan ribuan orangutan.'
+  ]},
+  cmp:{name:'Compass Directions',desc:'arah mata angin',notes:[
+    'North (utara), East (timur), South (selatan), West (barat).',
+    'Northeast = antara North dan East (timur laut); Southeast = antara South dan East (tenggara); Southwest = antara South dan West (barat daya); Northwest = antara North dan West (barat laut).'
+  ]},
+  adv:{name:'Adverb of Manner',desc:'pengertian, cara membentuk, bentuk tidak beraturan, posisi dalam kalimat',notes:[
+    'Adverb of manner adalah kata yang menjelaskan bagaimana suatu tindakan terjadi atau bagaimana orang/hewan melakukan sesuatu.',
+    'Adjective + -ly: quick → quickly; sudden → suddenly; proper → properly; common → commonly; wise → wisely.',
+    'Berakhiran -y: y menjadi -ily: happy → happily; easy → easily; angry → angrily; sleepy → sleepily; grumpy → grumpily.',
+    'Berakhiran -able: -le menjadi -ly: comfortable → comfortably.',
+    'Tidak beraturan: good → well; fast → fast; hard → hard.',
+    'Posisi: setelah main verb (Alif speaks well) atau setelah object (Meisya sings a dangdut song beautifully).',
+    'Bedakan adjective (Meisya is beautiful) dan adverb (Meisya dances beautifully).'
+  ]},
+  pas:{name:'Passive Voice',desc:'rumus BE + Verb 3 pada berbagai tense',notes:[
+    'Rumus dasar: BE + Verb 3 (past participle). Object kalimat aktif menjadi subject kalimat pasif, pelaku menjadi by + agent.',
+    'Simple present: is/am/are + V3 (Fried rice is eaten by Zelga).',
+    'Present continuous: is/am/are + being + V3 (Cakes are being cooked by my mother).',
+    'Present perfect: has/have + been + V3 (Kites have been made by Nugroho).',
+    'Simple future: will + be + V3 (A dangdut song will be sung by Gama).',
+    'Perhatikan subject jamak atau tunggal: Tigers are being killed; The whiteboard has been cleaned.'
+  ]},
+  ad:{name:'Advertisement',desc:'definisi, tujuan, jenis, generic structure, language features',notes:[
+    'Definisi: teks, gambar, audio, atau video yang mempromosikan produk, jasa, dan acara.',
+    'Tujuan: membujuk pembaca membeli/memakai produk atau jasa; memberi informasi; meyakinkan bahwa produk baik; mempromosikan.',
+    'Jenis: product advertisement (barang), service advertisement (jasa), event advertisement (kegiatan atau acara).',
+    'Generic structure: headline/product name; description/body copy; special offer (opsional); call to action (CTA); contact information.',
+    'Language features: positive adjectives (comfortable, delicious); imperative sentences (Try it now!); catchy language/slogan.',
+    'Contoh Sunny Morning Cafe: headline Sunny Morning Cafe; slogan The best coffee in town!; special offer Get 20% off for your first visit!; CTA Visit us today!; kontak alamat, jam buka, akun media sosial, nomor telepon.'
+  ]},
+  imp:{name:'Imperative Sentence',desc:'definisi, ciri, jenis, contoh penggunaan',notes:[
+    'Definisi: kalimat yang memberi perintah, permintaan, instruksi, peringatan, atau saran secara langsung.',
+    'Ciri: subjek hampir selalu “you” yang tidak disebut; memakai base verb (tanpa to); diakhiri titik (.) atau tanda seru (!); menambah please membuat perintah menjadi permintaan sopan.',
+    'Positive imperative: Stop! Please pass the salt. Close the door! Boil the milk for two minutes.',
+    'Negative imperative: Don’t (Do not) + base verb: Don’t touch that! Don’t be late.',
+    'Inclusive imperative: Let’s (Let us) + base verb: Let’s eat; Let’s go for a walk; Let’s not argue.',
+    'Contoh: di kelas (Listen carefully to the instructions), di rumah (Turn off the lights before you leave), petunjuk arah (Turn left at the next intersection).'
+  ]}
+};
+var TORDER=['report','deg','voc','cmp','adv','pas','ad','imp'];
+
+var CTX={
+  ages:'<div class="ctxw"><table class="ctx"><thead><tr><th>Name</th><th>Age</th></tr></thead><tbody><tr><td>Keysa</td><td>14 years old</td></tr><tr><td>Umi</td><td>14 years old</td></tr><tr><td>Cindy</td><td>13 years old</td></tr><tr><td>Jauvani</td><td>15 years old</td></tr></tbody></table></div>',
+  animals:'<div class="ctxw"><table class="ctx"><thead><tr><th>No</th><th>Animals</th><th>Height</th><th>Weight</th></tr></thead><tbody><tr><td>1</td><td>An elephant</td><td>3.5 m</td><td>5 tons</td></tr><tr><td>2</td><td>A giraffe</td><td>5 m</td><td>1.2 tons</td></tr><tr><td>3</td><td>A giant panda</td><td>1.7 m</td><td>160 kg</td></tr></tbody></table></div>',
+  phones:'<div class="ctxw"><table class="ctx"><thead><tr><th>Phone</th><th>Price</th></tr></thead><tbody><tr><td>HP A</td><td>Rp15.000.000</td></tr><tr><td>HP B</td><td>Rp10.000.000</td></tr><tr><td>HP C</td><td>Rp5.000.000</td></tr></tbody></table></div>'
+};
+
+function q(t,text,o,c,e,ctx){return {t:t,q:text,o:o,c:c,e:e,ctx:ctx||''};}
+
+var Q=[
+// Report Text (1-6)
+q('report','What is the purpose of a report text?',
+ ['To tell a past event in chronological order','To persuade readers to buy a product','To give instructions step by step','To describe something in general'],3,
+ 'Report text bertujuan menggambarkan sesuatu secara umum, misalnya hewan, tumbuhan, benda, tempat umum, atau fenomena alam. Menceritakan peristiwa lampau adalah ciri recount/narrative, membujuk pembeli adalah ciri advertisement, dan memberi langkah-langkah adalah ciri procedure text.'),
+q('report','What is the generic structure of a report text?',
+ ['Orientation – Complication – Resolution','Headline – Description – Call to Action','General classification – Description','Thesis – Arguments – Reiteration'],2,
+ 'Struktur report text: General classification (memperkenalkan dan mendefinisikan topik), lalu Description (menjelaskan bagian dan fungsinya, sifat, serta kebiasaan atau perilaku). Orientation–Complication–Resolution adalah struktur narrative, Headline–Description–CTA adalah unsur iklan, dan Thesis–Arguments–Reiteration adalah struktur exposition.'),
+q('report','Which sentence is the general classification of a report text about elephants?',
+ ['“Elephants are the largest living land animals on Earth.”','“Elephants use their trunks to breathe, drink, and grab objects.”','“Their large ears help regulate their body temperature.”','“Both species are herbivores, spending most of their time eating grasses, leaves, and fruits.”'],0,
+ 'Kalimat “Elephants are the largest living land animals on Earth.” memperkenalkan topik dan menggolongkannya, sehingga ini general classification. Tiga kalimat lainnya menjelaskan fungsi bagian tubuh, kebiasaan makan, dan sifat gajah, jadi termasuk description.'),
+q('report','The description part of a report text tells what the phenomenon is like in terms of the following, EXCEPT ...',
+ ['parts and their functions','qualities','habit or behavior','an invitation to buy it now'],3,
+ 'Description pada report text menjelaskan topik dari sisi parts and their functions, qualities, dan habit or behavior. Ajakan membeli (“buy it now”) adalah call to action pada iklan, bukan bagian report text.'),
+q('report','Which set contains the language features of a report text?',
+ ['Simple present tense, general nouns, linking verbs (is, are, has, have), technical terms','Simple past tense, specific participants, action verbs, time connectives','Imperative sentences, positive adjectives, catchy slogans','Passive voice only, future tense, expressions of opinion'],0,
+ 'Report text memakai simple present tense, general nouns (mis. cat, TV, elephants), linking/relational verbs (is, are, has, have), dan technical terms. Pilihan B milik narrative/recount, pilihan C milik advertisement.'),
+q('report','Hospital, supermarket, and bus station are examples of report text topics about ...',
+ ['natural phenomena','public places/buildings','things','plants'],1,
+ 'Bus station, hospital, supermarket, park, dan restaurant termasuk topik public places/buildings. Natural phenomena contohnya rain, storm, flood, earthquake, eclipse; things contohnya table, chair, backpack, radio, spoon; plants contohnya flower, apple, grape, garlic, spinach.'),
+// Degrees of comparison (7-21)
+q('deg','Keysa is 14 years old and Umi is also 14 years old. Keysa is ___ Umi.',
+ ['older than','the oldest of','as old as','more old than'],2,
+ 'Umur Keysa dan Umi sama-sama 14 tahun, sehingga dipakai positive degree: as + adjective + as. Kalimat lengkapnya: Keysa is as old as Umi.','ages'),
+q('deg','Umi is 14 years old and Cindy is 13 years old. Umi is ___ Cindy.',
+ ['as old as','the oldest of','oldest than','older than'],3,
+ 'Umi (14) lebih tua daripada Cindy (13). Membandingkan dua orang memakai comparative: older than. Kalimat: Umi is older than Cindy.','ages'),
+q('deg','Who is the youngest of all?',
+ ['Keysa','Umi','Cindy','Jauvani'],2,
+ 'Umur paling kecil adalah Cindy, 13 tahun, sehingga Cindy is the youngest of all. Jauvani (15 tahun) adalah the oldest of all.','ages'),
+q('deg','Which pattern is used for the positive degree?',
+ ['as + adjective + as','adjective-er + than','the + adjective-est','more + adjective + than'],0,
+ 'Positive degree membandingkan dua hal yang sama: as + adjective + as. Adjective-er + than dan more + adjective + than adalah comparative, sedangkan the + adjective-est adalah superlative.'),
+q('deg','Which sentence uses the superlative degree?',
+ ['Keysa is as old as Umi.','Umi is older than Cindy.','Jauvani is the oldest of all.','Cindy is younger than Jauvani.'],2,
+ 'Superlative memakai the + adjective-est atau the most + adjective untuk menyatakan paling di antara semua. Jauvani is the oldest of all adalah superlative. A memakai as…as (positive), sedangkan B dan D memakai -er than (comparative).'),
+q('deg','What are the comparative and superlative forms of “red”?',
+ ['reder – redest','more red – most red','redder – redest','redder – reddest'],3,
+ 'Adjective satu suku kata berpola konsonan–vokal–konsonan menggandakan konsonan akhir sebelum -er/-est: red → redder → reddest. Hal yang sama berlaku pada dim, mad, flat, dan glad.'),
+q('deg','What are the comparative and superlative forms of “tasty”?',
+ ['tastyer – tastyest','tastier – tastiest','more tasty – most tasty','tastier – tastyest'],1,
+ 'Adjective berakhiran -y mengubah y menjadi i lalu ditambah -er/-est: tasty → tastier → tastiest. Pola yang sama berlaku pada angry, sleepy, lively, dan grumpy.'),
+q('deg','Which adjective forms its comparative with “more” and its superlative with “most”?',
+ ['brave','tall','confident','wise'],2,
+ 'Adjective panjang memakai more dan most: confident → more confident → most confident. Brave, tall, dan wise adalah adjective pendek: braver – bravest, taller – tallest, wiser – wisest.'),
+q('deg','What are the comparative and superlative forms of “bad”?',
+ ['badder – baddest','worse – worst','more bad – most bad','worse – worse'],1,
+ 'Bad termasuk adjective tidak beraturan: bad → worse → worst. Bentuk badder, baddest, atau more bad salah.'),
+q('deg','Which row of irregular adjectives is correct?',
+ ['little – less – least','few – less – least','many – fewer – fewest','much – fewer – fewest'],0,
+ 'Urutan yang benar: little → less → least; few → fewer → fewest; many/much → more → most. Pilihan lain mencampur bentuk-bentuk tersebut.'),
+q('deg','The comparative form of “far” can be written ...',
+ ['farer','farrer','more far','farther or further'],3,
+ 'Far memiliki comparative farther atau further, dan superlative farthest atau furthest. Bentuk farer atau farrer tidak ada, dan far tidak memakai more.'),
+q('deg','What is the superlative form of “ill”?',
+ ['illest','most ill','worst','worse'],2,
+ 'Ill (sakit) tidak beraturan: ill → worse → worst, sama seperti bad. Worse adalah comparative, sedangkan worst adalah superlative.'),
+q('deg','Look at the table. Which sentence is correct?',
+ ['A giraffe is taller than an elephant.','A giraffe is tallest than an elephant.','A giraffe is more tall than an elephant.','A giraffe is as tall as an elephant.'],0,
+ 'Tinggi giraffe 5 m dan elephant 3,5 m, sehingga giraffe lebih tinggi. Tall adalah adjective pendek, maka comparative-nya taller than, bukan more tall atau tallest than. Tinggi keduanya berbeda, jadi as…as salah.','animals'),
+q('deg','Look at the table. Which statement is true?',
+ ['A giant panda is the tallest of all.','An elephant is the heaviest of all.','A giraffe is shorter than a giant panda.','An elephant is lighter than a giraffe.'],1,
+ 'Berat gajah 5 ton, jerapah 1,2 ton, panda 160 kg, jadi gajah paling berat (the heaviest atau the biggest of all). Jerapah paling tinggi (5 m), bukan panda, dan jerapah lebih tinggi dari panda. Gajah lebih berat dari jerapah.','animals'),
+q('deg','Look at the prices. Which sentence is correct?',
+ ['HP C is more expensive than HP B.','HP A is cheaper than HP B.','HP B is the most expensive of all.','HP A is the most expensive of all.'],3,
+ 'HP A (Rp15.000.000) paling mahal, HP B Rp10.000.000, HP C Rp5.000.000. Maka HP A is the most expensive of all. HP C lebih murah dari HP B, dan HP A lebih mahal dari HP B.','phones'),
+// Vocabulary & orangutan (22-25)
+q('voc','What is the meaning of the word “wean”?',
+ ['berkeliaran','menyapih','menggenggam','membahayakan'],1,
+ 'Wean = menyapih (menghentikan bayi dari menyusu). Roam = berkeliaran, grasp = menggenggam, endanger = membahayakan.'),
+q('voc','Forest fires endanger the lives of many animals. The word “endanger” means ...',
+ ['membahayakan','menyapih','menggenggam','berkeliaran'],0,
+ 'Endanger = membahayakan. Forest fires endanger the lives of many animals berarti kebakaran hutan membahayakan nyawa banyak hewan.'),
+q('voc','Which pair of English word and Indonesian meaning is correct?',
+ ['Occasionally – kadang-kadang','Scarce – sendiri','Solitary – jarang','Roam – menyapih'],0,
+ 'Occasionally = kadang-kadang. Scarce = jarang/langka, solitary = sendiri/menyendiri, dan roam = berkeliaran.'),
+q('voc','Based on the text about orangutans that you learned, which statement is TRUE?',
+ ['Orangutans really live in groups.','A female orangutan is smaller than the male.','A female orangutan can give birth to 3 or 4 infants at a time.','Hunting regulations have stopped the killing of orangutans.'],1,
+ 'Pada latihan true/false tentang orangutan, pernyataan “A female orangutan is smaller than the male” bernilai benar. Orangutan tidak hidup berkelompok, betina tidak melahirkan 3–4 bayi sekaligus, dan peraturan perburuan belum menghentikan pembunuhan orangutan (ketiganya salah).'),
+// Compass (26)
+q('cmp','Which direction is between South and East?',
+ ['Northeast','Southwest','Southeast','Northwest'],2,
+ 'Arah di antara South dan East adalah Southeast (tenggara). Northeast = timur laut, Southwest = barat daya, Northwest = barat laut.'),
+// Adverb of manner (27-33)
+q('adv','An adverb of manner describes ...',
+ ['where an action happens','when an action happens','how often an action happens','how an action happens'],3,
+ 'Adverb of manner menjelaskan bagaimana suatu tindakan terjadi atau bagaimana orang/hewan melakukan sesuatu. Where, when, dan how often berturut-turut adalah adverb of place, time, dan frequency.'),
+q('adv','Meisya sings a dangdut song ___.',
+ ['beautiful','beauty','beautify','beautifully'],3,
+ 'Beautiful adalah adjective. Untuk menerangkan verb sings dibutuhkan adverb of manner: beautifully (beautiful + -ly).'),
+q('adv','Alif speaks English ___.',
+ ['good','goodly','well','best'],2,
+ 'Good (adjective) berubah menjadi well (adverb). Alif is good (adjective) → Alif speaks English well (adverb of manner). Goodly bukan bentuk yang dipakai.'),
+q('adv','What is the adverb form of “easy”?',
+ ['easyly','easily','easy','easiness'],1,
+ 'Adjective berakhiran -y: ubah y menjadi -ily. Easy → easily, sama seperti happy → happily dan angry → angrily.'),
+q('adv','Which pair is an irregular (exceptional) adverb of manner?',
+ ['quick – quickly','happy – happily','hard – hard','wise – wisely'],2,
+ 'Hard → hard termasuk bentuk tidak beraturan, bersama fast → fast dan good → well. Quick, happy, dan wise membentuk adverb dengan -ly atau -ily.'),
+q('adv','What is the adverb form of “comfortable”?',
+ ['comfortably','comfortablely','comfortabley','comfortable'],0,
+ 'Adjective berakhiran -able: ubah -le menjadi -ly. Comfortable → comfortably.'),
+q('adv','In “Meisya sings a dangdut song beautifully”, the adverb “beautifully” is placed ...',
+ ['before the subject','after the object','between the article and the noun','before the main verb'],1,
+ 'Adverb of manner biasanya diletakkan setelah main verb (Alif speaks well) atau setelah object (Meisya sings a dangdut song beautifully).'),
+// Passive voice (34-39)
+q('pas','What is the formula of the passive voice?',
+ ['Subject + Verb 1','Subject + Verb-ing','will + Verb 1','BE + Verb 3'],3,
+ 'Rumus passive voice: BE + Verb 3 (past participle). Bentuk BE disesuaikan dengan tense: is/am/are, being, been, atau be.'),
+q('pas','Change into passive voice: “Zelga eats fried rice.”',
+ ['Fried rice is eaten by Zelga.','Fried rice eaten by Zelga.','Fried rice was eaten by Zelga.','Fried rice is eating by Zelga.'],0,
+ 'Simple present: is/am/are + Verb 3. Eats menjadi is eaten, sehingga Fried rice is eaten by Zelga. Eaten adalah Verb 3 dari eat.'),
+q('pas','Change into passive voice: “My mother is cooking cakes.”',
+ ['Cakes are cooked by my mother.','Cakes is being cooked by my mother.','Cakes are being cooked by my mother.','Cakes have been cooked by my mother.'],2,
+ 'Present continuous (is cooking) berubah menjadi am/is/are + being + Verb 3. Karena cakes jamak, kalimatnya Cakes are being cooked by my mother.'),
+q('pas','Change into passive voice: “Nugroho has made kites.”',
+ ['Kites are made by Nugroho.','Kites have been made by Nugroho.','Kites has been made by Nugroho.','Kites were being made by Nugroho.'],1,
+ 'Present perfect (has made) berubah menjadi have/has + been + Verb 3. Karena kites jamak, kalimatnya Kites have been made by Nugroho.'),
+q('pas','Change into passive voice: “Gama will sing a dangdut song.”',
+ ['A dangdut song will be sung by Gama.','A dangdut song will be sang by Gama.','A dangdut song is sung by Gama.','A dangdut song will been sung by Gama.'],0,
+ 'Simple future (will sing) berubah menjadi will + be + Verb 3. Verb 3 dari sing adalah sung: A dangdut song will be sung by Gama.'),
+q('pas','Change into passive voice: “Hunters are killing tigers these days.”',
+ ['Tigers are killed by hunters these days.','Tigers have been killed by hunters these days.','Tigers is being killed by hunters these days.','Tigers are being killed by hunters these days.'],3,
+ 'Present continuous: are killing berubah menjadi are being killed. Tigers jamak sehingga memakai are being killed, bukan is being atau have been.'),
+// Advertisement (40-45)
+q('ad','What is an advertisement?',
+ ['A text, picture, audio or video that promotes a product, service or event','A text that describes something in general','A text that tells how to make something','A text that tells a past event'],0,
+ 'Advertisement (iklan) adalah teks, gambar, audio, atau video yang mempromosikan produk, jasa, atau acara. Pilihan lain adalah ciri report text, procedure text, dan recount.'),
+q('ad','Which one is the purpose of an advertisement?',
+ ['To entertain readers with a funny story','To describe an animal in general','To persuade readers to buy or use the product or service','To tell readers about a past event'],2,
+ 'Tujuan iklan adalah membujuk pembaca membeli atau memakai produk/jasa, selain memberi informasi, meyakinkan bahwa produknya baik, dan mempromosikannya.'),
+q('ad','A poster announcing a school music concert next Saturday is an example of ...',
+ ['product advertisement','service advertisement','event advertisement','report text'],2,
+ 'Poster konser sekolah menginformasikan sebuah acara, maka ini event advertisement. Product advertisement menawarkan barang dan service advertisement menawarkan jasa.'),
+q('ad','In the Sunny Morning Cafe advertisement, “Get 20% off for your first visit!” is the ...',
+ ['headline','special offer','call to action','contact information'],1,
+ 'Special offer (opsional) berisi tambahan seperti diskon, promo, atau bonus. “Get 20% off for your first visit!” adalah diskon, sehingga ini special offer.'),
+q('ad','Which sentence is the call to action (CTA) in the Sunny Morning Cafe advertisement?',
+ ['The best coffee in town!','Open: Daily, 07:00 am – 10:00 pm','Location: 123 Maple Street, Semarang','Visit us today!'],3,
+ 'Call to action (CTA) adalah kalimat ajakan agar pembaca segera bertindak, seperti “Buy now!” atau “Visit us today!”. “The best coffee in town!” adalah slogan, sedangkan jam buka dan lokasi adalah informasi kontak.'),
+q('ad','“Try it now!” shows which language feature of an advertisement?',
+ ['Positive adjectives','Imperative sentences','General nouns','Passive voice'],1,
+ '“Try it now!” berupa perintah atau ajakan, sehingga termasuk imperative sentences. Positive adjectives contohnya comfortable dan delicious, sedangkan catchy language/slogan contohnya “The best coffee in town!”.'),
+// Imperative (46-50)
+q('imp','An imperative sentence is a sentence that ...',
+ ['gives a direct command, request, instruction, warning or advice','describes the parts and qualities of something','tells an action that happened in the past','compares two or more things'],0,
+ 'Imperative sentence memberi perintah, permintaan, instruksi, peringatan, atau saran secara langsung. Pilihan lain adalah ciri report text, past tense, dan degrees of comparison.'),
+q('imp','What is the subject of an imperative sentence?',
+ ['I','We','They','An unstated (implied) “you”'],3,
+ 'Subjek imperative hampir selalu tidak disebutkan karena sudah dipahami sebagai “you”. Close the door! berarti (You) close the door!'),
+q('imp','Which sentence is a correct imperative sentence?',
+ ['Closes the door!','Close the door!','To close the door!','You closing the door!'],1,
+ 'Imperative memakai base verb (infinitif tanpa to) dan biasanya tanpa subjek: Close the door! Pilihan lain salah karena memakai closes, to close, atau you closing.'),
+q('imp','Which sentence is an inclusive imperative (a suggestion made together with others)?',
+ ['Let’s go for a walk.','Don’t forget to water the plant.','Please pass the salt.','Turn left at the next intersection.'],0,
+ 'Inclusive imperative dibuat dengan Let’s (Let us) + base verb untuk mengajak orang lain: Let’s go for a walk. B adalah negative imperative, C adalah positive imperative yang sopan dengan please, dan D adalah petunjuk arah.'),
+q('imp','Which sentence is a negative imperative (prohibiting an action)?',
+ ['Listen carefully to the instructions.','Raise your hand if you have a question.','Don’t talk during the exam!','Cross the street carefully!'],2,
+ 'Negative imperative melarang suatu tindakan dan dibentuk dengan Don’t (Do not) + base verb: Don’t talk during the exam! Tiga kalimat lainnya adalah positive imperative.')
+];
+var N=Q.length;
+var app=document.getElementById('app');
+var S;
+function fresh(){S={view:'start',i:0,ans:[],doubt:[],chk:[],list:false,filter:'all',top:false,focus:null};for(var k=0;k<N;k++){S.ans.push(-1);S.doubt.push(false);S.chk.push(false);}}
+fresh();
+
+function counts(){var a=0,d=0,c=0;for(var k=0;k<N;k++){if(S.ans[k]>=0)a++;if(S.doubt[k])d++;if(S.chk[k])c++;}return {a:a,d:d,c:c};}
+function results(){
+  var ok=0,bad=0,blank=0,per={};
+  TORDER.forEach(function(t){per[t]={ok:0,n:0,wrong:[]};});
+  for(var k=0;k<N;k++){
+    var t=Q[k].t,u=S.ans[k];per[t].n++;
+    if(u<0){blank++;per[t].wrong.push(k+1);}
+    else if(u===Q[k].c){ok++;per[t].ok++;}
+    else{bad++;per[t].wrong.push(k+1);}
+  }
+  return {ok:ok,bad:bad,blank:blank,per:per};
+}
+
+function vStart(){
+  var mats=TORDER.map(function(t){return '<li><b>'+TOPICS[t].name+'</b><span>'+TOPICS[t].desc+'</span></li>';}).join('');
+  return '<div id="top" class="wrap"><section class="sheet">'+
+    '<p class="eyebrow">Latihan soal SAS · Semester Ganjil 2026/2027</p>'+
+    '<h1>Kuis Bahasa Inggris Kelas 9</h1>'+
+    '<p class="sub">Mata pelajaran: <strong>Bahasa Inggris</strong> · SMP Kelas IX</p>'+
+    '<h2 style="margin-top:22px">Materi yang tercantum di SAS</h2>'+
+    '<ul class="mat">'+mats+'</ul>'+
+    '<ul class="facts"><li><b>50</b>soal pilihan ganda A–D</li><li><b>Tanpa</b>batas waktu</li><li><b>Cek</b>benar/salah tiap soal</li></ul>'+
+    '<button type="button" class="btn btn-start" data-a="start">Mulai</button>'+
+    '</section></div>';
+}
+
+function vQuiz(){
+  var i=S.i,qq=Q[i],c=counts(),pct=Math.round(c.c/N*100),done=S.chk[i],okq=S.ans[i]===qq.c;
+  var cells='';
+  for(var k=0;k<N;k++){
+    var u=S.ans[k],cls='cell'+(S.chk[k]?(u===Q[k].c?' okc':' badc'):(S.doubt[k]?' dbt':(u>=0?' ans':'')))+(k===i?' cur':'');
+    cells+='<button type="button" class="'+cls+'" data-a="goto" data-n="'+k+'" aria-label="Soal '+(k+1)+(u>=0?', dijawab '+LTR[u]:', belum dijawab')+(S.chk[k]?(u===Q[k].c?', benar':', salah'):(S.doubt[k]?', ragu-ragu':''))+'"><span class="n">'+(k+1)+'</span><span class="l">'+(u>=0?LTR[u]:'')+'</span></button>';
+  }
+  var panel=S.list?('<div id="listpanel"><div class="grid">'+cells+'</div>'+
+    '<div class="legend"><span><i></i>Belum dijawab</span><span><i class="a"></i>Sudah dijawab (huruf = pilihanmu)</span><span><i class="d"></i>Ragu-ragu</span><span><i class="g"></i>Sudah dicek: benar</span><span><i class="r"></i>Sudah dicek: salah</span></div>'+
+    '<div class="panelfoot"><button type="button" class="btn btn-primary" data-a="finish">Selesai</button></div></div>'):'';
+  var opts=qq.o.map(function(t,k){
+    var ex='',mk='';
+    if(done){
+      if(k===qq.c){ex=' right';mk='<span class="m">Jawaban benar</span>';}
+      else if(k===S.ans[i]){ex=' wrong';mk='<span class="m">Jawabanmu</span>';}
+    }
+    return '<button type="button" class="opt'+ex+'" role="radio" aria-checked="'+(S.ans[i]===k)+'" data-a="choose" data-k="'+k+'" data-focus="o'+k+'"'+(done?' disabled':'')+'><span class="ltr">'+LTR[k]+'</span><span class="otext">'+t+'</span>'+mk+'</button>';
+  }).join('');
+  var below=done?
+    ('<div class="fb '+(okq?'ok':'bad')+'" id="fb" tabindex="-1"><p class="fbt">'+(okq?'Benar!':'Salah')+'</p><p>Jawaban yang benar: <b>'+LTR[qq.c]+'. '+qq.o[qq.c]+'</b></p></div>'+
+     '<div class="exp"><b>Pembahasan</b>'+qq.e+'</div>'):
+    ('<div class="tools"><button type="button" class="chip" aria-pressed="'+S.doubt[i]+'" data-a="doubt">Ragu-ragu</button>'+
+     '<button type="button" class="link" data-a="clear"'+(S.ans[i]<0?' disabled':'')+'>Hapus jawaban</button></div>'+
+     '<button type="button" class="btn btn-check" data-a="check"'+(S.ans[i]<0?' disabled':'')+'>Cek Jawaban</button>'+
+     (S.ans[i]<0?'<p class="hint">Pilih satu jawaban dulu, lalu tekan Cek Jawaban.</p>':''));
+  var last=i===N-1;
+  return '<div id="top" class="wrap">'+
+    '<section class="sheet">'+
+      '<div class="top"><div><div class="pos">Soal '+(i+1)+' dari '+N+'</div><div class="prog">Sudah dicek '+c.c+' dari '+N+(c.d?' · ragu-ragu '+c.d:'')+'</div></div>'+
+      '<button type="button" class="listbtn" data-a="toggleList" aria-expanded="'+S.list+'" aria-controls="listpanel">Daftar Soal</button></div>'+
+      '<div class="bar" aria-hidden="true"><i style="width:'+pct+'%"></i></div>'+
+      panel+
+    '</section>'+
+    '<section class="sheet" aria-labelledby="qtext">'+
+      '<p class="tag">'+TOPICS[qq.t].name+'</p>'+
+      '<p class="qtext" id="qtext"><span class="qno">'+(i+1)+'.</span>'+qq.q+'</p>'+
+      (qq.ctx?CTX[qq.ctx]:'')+
+      '<div class="opts" role="radiogroup" aria-labelledby="qtext">'+opts+'</div>'+
+      below+
+    '</section>'+
+    '<div class="nav"><button type="button" class="btn btn-ghost" data-a="prev"'+(i===0?' disabled':'')+'>Sebelumnya</button>'+
+    (last?'<button type="button" class="btn btn-primary" data-a="finish">Selesai</button>':'<button type="button" class="btn btn-primary" data-a="next">Berikutnya</button>')+'</div>'+
+    '<p class="hint">Jawaban bisa diubah sebelum kamu menekan Cek Jawaban. Setelah dicek, jawaban terkunci.</p>'+
+  '</div>';
+}
+
+function numBtns(list){return '<div class="nums">'+list.map(function(k){return '<button type="button" data-a="goto" data-n="'+k+'" data-back="1">'+(k+1)+'</button>';}).join('')+'</div>';}
+function vConfirm(){
+  var un=[],db=[];
+  for(var k=0;k<N;k++){if(S.ans[k]<0)un.push(k);else if(!S.chk[k])db.push(k);}
+  return '<div id="top" class="wrap"><section class="sheet">'+
+    '<p class="eyebrow">Sebelum dikumpulkan</p><h1>Selesaikan kuis?</h1>'+
+    '<p class="sub">Terjawab '+(N-un.length)+' dari '+N+' soal. Setelah dikumpulkan, jawaban tidak bisa diubah.</p>'+
+    (un.length?'<h3 style="margin-top:18px">Belum dijawab ('+un.length+')</h3>'+numBtns(un):'<p style="margin-top:18px">Semua soal sudah dijawab.</p>')+
+    (db.length?'<h3 style="margin-top:18px">Dijawab tapi belum dicek ('+db.length+')</h3>'+numBtns(db)+'<p class="sumline" style="margin-top:8px">Jawaban yang belum dicek tetap dinilai.</p>':'')+
+    '<div class="nav" style="margin-top:22px"><button type="button" class="btn btn-ghost" data-a="back">Kembali ke soal</button><button type="button" class="btn btn-primary" data-a="submit">Kumpulkan</button></div>'+
+  '</section></div>';
+}
+
+function verdict(n){return n>=85?'Sangat baik':n>=70?'Baik':n>=55?'Cukup':'Perlu belajar lagi';}
+function topicMsg(p){
+  if(p>=80)return 'Sudah kuat. Cukup baca ulang rangkuman sebelum SAS.';
+  if(p>=60)return 'Cukup. Pelajari lagi soal yang salah dan rangkuman materinya.';
+  return 'Perlu dipelajari ulang. Mulai dari rangkuman materi di bawah.';
+}
+function review(k){
+  var qq=Q[k],u=S.ans[k],ok=u===qq.c,st=u<0?'blank':(ok?'ok':'bad'),lb=u<0?'Tidak dijawab':(ok?'Benar':'Salah');
+  var opts=qq.o.map(function(t,j){
+    var cls='ro'+(j===qq.c?' right':(j===u?' wrong':'')),m=j===qq.c?'Jawaban benar':(j===u?'Jawabanmu':'');
+    return '<div class="'+cls+'"><span class="ltr">'+LTR[j]+'</span><span class="otext">'+t+'</span><span class="m">'+m+'</span></div>';
+  }).join('');
+  return '<section class="sheet rv"><div class="head"><h3>Soal '+(k+1)+' · '+TOPICS[qq.t].name+'</h3><span class="st '+st+'">'+lb+'</span></div>'+
+    '<p class="qtext">'+qq.q+'</p>'+(qq.ctx?CTX[qq.ctx]:'')+
+    '<div class="rv">'+opts+'</div>'+
+    '<p class="sumline">Jawabanmu: '+(u<0?'belum dijawab':LTR[u])+' · Jawaban benar: '+LTR[qq.c]+(S.doubt[k]?' · kamu menandai ragu-ragu':'')+'</p>'+
+    '<div class="exp"><b>Penjelasan</b>'+qq.e+'</div></section>';
+}
+function vResult(){
+  var r=results(),nilai=Math.round(r.ok/N*100);
+  var tb=TORDER.map(function(t){
+    var p=r.per[t],pc=Math.round(p.ok/p.n*100),cls=pc>=80?'good':(pc>=60?'mid':'low');
+    return '<div class="tr '+cls+'"><div class="row"><span>'+TOPICS[t].name+'</span><span>'+p.ok+' / '+p.n+' benar</span></div>'+
+      '<div class="meter"><i style="width:'+pc+'%"></i></div>'+
+      '<p class="msg">'+topicMsg(pc)+(p.wrong.length?' Perlu dicek: soal no. '+p.wrong.join(', ')+'.':'')+'</p></div>';
+  }).join('');
+  var notes=TORDER.map(function(t){
+    return '<details class="note"><summary>'+TOPICS[t].name+'</summary><ul>'+TOPICS[t].notes.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></details>';
+  }).join('');
+  var f=S.filter,idx=[];
+  for(var k=0;k<N;k++){var u=S.ans[k],ok=u===Q[k].c;
+    if(f==='all'||(f==='ok'&&u>=0&&ok)||(f==='bad'&&u>=0&&!ok)||(f==='blank'&&u<0))idx.push(k);}
+  function tab(id,lb,n){return '<button type="button" data-a="filter" data-f="'+id+'" aria-pressed="'+(f===id)+'">'+lb+' ('+n+')</button>';}
+  return '<div id="top" class="wrap">'+
+    '<section class="sheet"><p class="eyebrow">Hasil kuis · Bahasa Inggris Kelas 9</p>'+
+    '<div class="score"><b>'+nilai+'</b><span>nilai · '+verdict(nilai)+'</span></div>'+
+    '<div class="stats"><div class="stat ok"><b>'+r.ok+'</b><span>Benar</span></div><div class="stat bad"><b>'+r.bad+'</b><span>Salah</span></div><div class="stat blank"><b>'+r.blank+'</b><span>Tidak dijawab</span></div></div>'+
+    '<p class="sumline" style="margin-top:12px">Nilai dihitung dari jumlah benar dibagi 50, dikali 100.</p></section>'+
+    '<section class="sheet"><h2>Evaluasi per materi</h2><div class="tb">'+tb+'</div></section>'+
+    '<section class="sheet"><h2>Rangkuman materi</h2><p class="sub">Buka tiap materi untuk membaca ulang rumus dan contohnya.</p><div style="margin-top:10px">'+notes+'</div></section>'+
+    '<section class="sheet"><h2>Pembahasan semua soal</h2>'+
+    '<div class="tabs">'+tab('all','Semua',N)+tab('ok','Benar',r.ok)+tab('bad','Salah',r.bad)+tab('blank','Tidak dijawab',r.blank)+'</div></section>'+
+    (idx.length?idx.map(review).join(''):'<section class="sheet"><p>Tidak ada soal pada kategori ini.</p></section>')+
+    '<button type="button" class="btn btn-primary" data-a="restart">Ulangi kuis</button>'+
+  '</div>';
+}
+
+function render(){
+  app.innerHTML=S.view==='start'?vStart():(S.view==='quiz'?vQuiz():(S.view==='confirm'?vConfirm():vResult()));
+  if(S.top){S.top=false;var t=document.getElementById('top');if(t&&t.scrollIntoView)t.scrollIntoView({block:'start'});}
+  if(S.focus){var el=app.querySelector('[data-focus="'+S.focus+'"]');S.focus=null;if(el&&el.focus)el.focus({preventScroll:true});}
+}
+function go(n){S.i=Math.max(0,Math.min(N-1,n));S.list=false;S.top=true;render();}
+
+app.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('[data-a]'):null;if(!b)return;
+  var a=b.getAttribute('data-a');
+  if(a==='start'){S.view='quiz';S.i=0;S.top=true;render();}
+  else if(a==='toggleList'){S.list=!S.list;render();}
+  else if(a==='goto'){S.view='quiz';go(parseInt(b.getAttribute('data-n'),10));}
+  else if(a==='choose'){if(S.chk[S.i])return;var k=parseInt(b.getAttribute('data-k'),10);S.ans[S.i]=k;S.focus='o'+k;render();}
+  else if(a==='clear'){if(S.chk[S.i])return;S.ans[S.i]=-1;render();}
+  else if(a==='doubt'){if(S.chk[S.i])return;S.doubt[S.i]=!S.doubt[S.i];render();}
+  else if(a==='check'){
+    if(S.ans[S.i]<0||S.chk[S.i])return;
+    S.chk[S.i]=true;S.doubt[S.i]=false;render();
+    var fb=document.getElementById('fb');if(fb&&fb.scrollIntoView)fb.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }
+  else if(a==='prev'){go(S.i-1);}
+  else if(a==='next'){go(S.i+1);}
+  else if(a==='finish'){S.view='confirm';S.list=false;S.top=true;render();}
+  else if(a==='back'){S.view='quiz';S.top=true;render();}
+  else if(a==='submit'){S.view='result';S.filter='all';S.top=true;render();}
+  else if(a==='filter'){S.filter=b.getAttribute('data-f');render();}
+  else if(a==='restart'){fresh();S.view='start';S.top=true;render();}
+});
+document.addEventListener('keydown',function(e){
+  if(S.view!=='quiz')return;
+  var tg=e.target&&e.target.tagName;if(tg==='INPUT'||tg==='TEXTAREA')return;
+  if(e.key==='ArrowRight')go(S.i+1);
+  else if(e.key==='ArrowLeft')go(S.i-1);
+});
+render();
+if(typeof window!=='undefined'){window.__quiz={Q:Q,S:function(){return S;},render:render,results:results,TOPICS:TOPICS};}
+})();
+</script>
+
+</body></html>
